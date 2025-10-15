@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Райымбек батыр</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+            color: #222;
+        }
+        header {
+            background: linear-gradient(90deg, #005f73, #0a9396);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        nav {
+            background-color: #0a9396;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #005f73;
+            border-bottom: 2px solid #0a9396;
+            padding-bottom: 5px;
+        }
+        img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        footer {
+            text-align: center;
+            background: #0a9396;
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Райымбек батыр</h1>
+        <p>Қазақ халқының ержүрек ұлы, елінің тәуелсіздігі үшін күрескен батыр</p>
+    </header>
+
+    <nav>
+        <a href="#omir">Өмірбаяны</a>
+        <a href="#erlik">Ерлігі</a>
+        <a href="#mura">Мұрасы</a>
+        <a href="#galereya">Галерея</a>
+    </nav>
+
+    <section id="omir">
+        <h2>Өмірбаяны</h2>
+        <p>Райымбек батыр (1705–1785) — жоңғар шапқыншылығына қарсы күресте ерекше көзге түскен қазақтың атақты қаһарманы. Ол Албан руынан шыққан, жастайынан ерлігімен, батырлығымен көзге түскен. Халық оның батырлығын, әділдігін, отаншылдығын ерекше құрметтеген.</p>
+    </section>
+
+    <section id="erlik">
+        <h2>Ерлігі</h2>
+        <p>Райымбек батыр жоңғарларға қарсы көптеген шайқастарға қатысып, ел мен жердің бостандығы үшін күрес жүргізді. Оның батырлық істері мен ерліктері қазақ елінің тәуелсіздік тарихында ерекше орын алады. Ол елді ұйыстырып, жауға қарсы рух берді.</p>
+    </section>
+
+    <section id="mura">
+        <h2>Мұрасы</h2>
+        <p>Райымбек батырдың есімімен аталған аудан, ауылдар мен көшелер бар. Алматы қаласында Райымбек батырға арналған ескерткіш пен кесене орнатылған. Оның есімі халық жадында мәңгі сақталған.</p>
+    </section>
+
+    <section id="galereya">
+        <h2>Галерея</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/kk/6/6b/Raiymbek_batyr.jpg" alt="Райымбек батыр ескерткіші">
+        <p style="text-align:center;">Райымбек батырдың ескерткіші, Алматы қаласы</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Райымбек батыр жайлы жоба | Автор: Мансұр</p>
+    </footer>
+</body>
+</html>
